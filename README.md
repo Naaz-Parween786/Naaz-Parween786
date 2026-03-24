@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Naaz Parween 👋
 
-<!--
-**Naaz-Parween786/Naaz-Parween786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Honours student at Ranchi University (Semester 5)
 
-Here are some ideas to get you started:
+🎯 Aspiring Data Analyst — working towards becoming job-ready before graduation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills I'm Learning
+
+- **Languages:** Python, SQL
+- **Libraries:** Pandas, Matplotlib, Seaborn
+- **Tools:** Jupyter Notebook, VS Code, Git, GitHub, Streamlit
+- **Concepts:** Exploratory Data Analysis, Data Visualization, Statistics
+
+---
+
+## 📊 Projects
+
+### 🔹 Student Performance Analysis
+Exploratory data analysis of 1,000 student records to identify key factors
+influencing academic performance across math, reading, and writing.
+
+- **Tools:** Python · Pandas · Matplotlib · Seaborn · Streamlit
+- **Live App:** [Click to view](https://student-performance-analysis-c3q95c7mdwachwpymwatfj.streamlit.app)
+- **GitHub:** [View Repository](https://github.com/Naaz-Parween786/Student-Performance-Analysis)
+
+---
+
+## 📫 Connect with me
+
+- **LinkedIn:** [Naaz Parween](https://www.linkedin.com/in/naaz-parween-5aba80376/)
+- **GitHub:** [Naaz-Parween786](https://github.com/Naaz-Parween786)
+- **Email:** parweennaaz985@gmail.com
