@@ -1,6 +1,6 @@
 # Hi, I'm Naaz Parween 👋
 
-🎓 BCA Honours student at Ranchi University (Semester 5)
+🎓 BCA Honours student at Marwari College, Ranchi (Semester 6)
 
 🎯 Aspiring Data Analyst — working towards becoming job-ready before graduation
 
