@@ -1,54 +1,61 @@
 # Hi, I'm Naaz Parween 👋
 
-🎓 BCA Honours student at Marwari College, Ranchi (Semester 6)
-
-🎯 Aspiring Data Analyst — working towards becoming job-ready before graduation
-
----
-
-## 🛠️ Skills I'm Learning
-
-- **Languages:** Python, SQL
-- **Libraries:** Pandas, Matplotlib, Seaborn
-- **Tools:** Jupyter Notebook, VS Code, Git, GitHub, Streamlit, Excel, PowerBI
-- **Concepts:** Exploratory Data Analysis, Data Visualization, Statistics
+🎓 **B.Sc. (Hons.) in Computer Applications** | Marwari College, Ranchi University (2023 – 2026)  
+📊 **Data Analyst & BI Developer** | Turning raw operational and financial data into actionable decisions  
+📍 Ranchi, Jharkhand, India *(Open to Remote & On-Site Data Analyst Roles)*
 
 ---
 
-## 📊 Projects
-
-### 🔹 Student Performance Analysis
-Exploratory data analysis of 1,000 student records to identify key factors
-influencing academic performance across math, reading, and writing.
-
-- **Tools:** Python · Pandas · Matplotlib · Seaborn · Streamlit
-- **Live App:** [Click to view](https://student-performance-analysis-c3q95c7mdwachwpymwatfj.streamlit.app)
-- **GitHub:** [View Repository](https://github.com/Naaz-Parween786/Student-Performance-Analysis)
-
-### 🔹 Data Analysis App
-A simple and interactive Data Analysis web app built with Python and Streamlit. 
-Upload any CSV file and instantly explore your data — no coding required!
-
-- **Tools:** Python · Pandas · Streamlit
-- **Live App:** [Click to view](https://naaz-data-analysis-at3hnp4ezhzjsywrts3deu.streamlit.app/)
-- **GitHub:** [View Repository](https://github.com/Naaz-Parween786/naaz-data-analysis)
-
-### 🔹Portfolio App
-A personal portfolio website built with Python and Streamlit showcasing my education, 
-skills, projects and career goals as an aspiring Data Analyst and Python Developer.
-
-- **Tools:** Python · Streamlit
-- **Live App:** [Click to view](https://naaz-portfolio-cnvew9fkjk7fwzfrmu9vsh.streamlit.app/)
-- **GitHub:** [View Repository](https://github.com/Naaz-Parween786/naaz-portfolio)
-
-
-
-
+## 💼 About Me
+I am a Computer Applications graduate specializing in **Data Analytics, Business Intelligence, and Automated ETL Pipelines**. Backed by a **3-month Data Analytics Internship** and end-to-end analytical case studies, I focus on cleaning messy real-world datasets, modeling business KPIs, and building interactive dashboards using **Excel, SQL, Power BI, and Python**.
 
 ---
 
-## 📫 Connect with me
+## 🛠️ Technical & Professional Skills
+* **Data Analytics & BI:** Microsoft Excel (Power Query, Power Pivot, DAX, XLOOKUP, INDEX-MATCH, PivotTables, VBA Macros), Power BI (DAX, Data Modeling), Exploratory Data Analysis (EDA), KPI & Financial Modeling
+* **Programming & Databases:** SQL (SQLite, MySQL, CTEs, Window Functions, Joins), Python (Pandas, NumPy, Regular Expressions, Matplotlib, Seaborn), MongoDB
+* **Tools & Workflow:** JupyterLab / Jupyter Notebook, VS Code, Git & GitHub, MS Office
+* **Core Strengths:** Root-Cause Problem Solving · Data Integrity & Auditing · Executive Dashboard Storytelling · Structured Technical Documentation
 
-- **LinkedIn:** [Naaz Parween](https://www.linkedin.com/in/naaz-parween-5aba80376/)
-- **GitHub:** [Naaz-Parween786](https://github.com/Naaz-Parween786)
-- **Email:** parweennaaz985@gmail.com
+---
+
+## 🏆 Featured Data Analytics Case Studies
+📂 **Central Portfolio Repository:** **[DATA-ANALYTICS-PORTFOLIO](https://github.com)** *(Organized by Excel, Power BI, SQL, Python & Multi-Tool Capstones)*
+
+### 1. [Financial Audit Data Pipeline & Power BI Dashboard](https://github.com) *(Internship Capstone)*
+* **Business Impact:** Built an end-to-end ETL and reconciliation pipeline across **100,000 raw server logs** and **14,183 active SQLite user profiles**, reconciling **$148.27M USD** in active-user revenue across 53,899 validated transactions into an interactive Power BI dashboard.
+* **Tech Stack:** SQL (CTEs & `ROW_NUMBER()` Window Functions) · Python (Pandas, Regex, `.ffill()`) · Power BI (DAX)
+
+### 2. [Retail Profitability & Discount Optimization Dashboard](https://github.com)
+* **Business Impact:** Audited 9,994 retail orders to uncover a **20% discount breaking point** where unit profit flipped negative (`-$46` to `-$107`/order), modeling a What-If discount cap recovering **+$219,191 (+76.5%)** in net profit.
+* **Tech Stack:** Excel · Power Query (ETL) · XLOOKUP · INDEX-MATCH · Weighted Calculated Fields · VBA Macros
+
+### 3. [Telecom Customer Churn & Revenue Retention Analysis](https://github.com)
+* **Business Impact:** Analyzed 7,043 customer accounts (**26.5% churn rate / $139,131 MRR at risk**), isolating Month-to-Month contracts (`42.7%` churn) and high-tier Fiber Optic plans (`62.5%` churn) to propose targeted retention campaigns.
+* **Tech Stack:** Excel · Cohort Segmentation · PivotTables · Dynamic Slicers
+
+---
+
+## 💼 Experience & Verified Training
+* **Data Analytics Intern** — *Internship Studio* *(Aug 1, 2026 – Nov 4, 2026)*
+  * Completed structured training and practical internship in Data Analytics (**Certificate of Internship:** `ISDTAI3595713` | **Certificate of Training:** `ISDTAT3595713`).
+  * Engineered an automated SQL-to-Python-to-Power BI financial audit pipeline processing 100K+ server logs in **1.15 seconds**, performing EUR-to-USD currency reconciliation and building interactive Power BI reports.
+* **Data Analytics Job Simulation** — *Deloitte Australia (via Forage)* *(Oct 2025 · Credential ID: `Wxu32FG9tM2SnyvKA`)*
+  * Completed commercial data analysis and forensic data auditing tasks, translating raw operational datasets into executive recommendations.
+* **Full Stack Python Development with MongoDB (OJT)** — *CITC – The Hub of IT, Ranchi* *(Apr 2026 – May 2026 · Grade A)*
+  * Built database-backed applications using Python and MongoDB, strengthening backend data handling and querying fundamentals.
+
+---
+
+## 🎓 Education & Core Certifications
+* **B.Sc. (Honours) in Computer Applications** — *Marwari College, Ranchi University* *(2023 – 2026)*
+* **Intermediate (12th, Science – PCM)** — *Ursuline Intermediate College, Ranchi* *(79.6%, 2023)*
+* **Secondary (10th)** — *Mother's International School, Ranchi* *(83.0%, 2021)*
+* **Advance Diploma in Computer Applications (ADCA)** — *Banerjee Tutorial & Computer Academy, Ranchi* *(Grade A+, 2024)*
+
+---
+
+## 📫 Connect With Me
+* **LinkedIn:** [Naaz Parween](https://linkedin.com)
+* **GitHub:** [https://github.com](https://github.com)
+* **Email:** parweennaaz985@gmail.com
