@@ -21,7 +21,7 @@ I am a Computer Applications graduate pursuing a career in **Data Analytics and 
 ---
 
 ## 🏆 Featured Data Analytics Case Studies
-📂 **Central Portfolio Repository:** **[DATA-ANALYTICS-PORTFOLIO](https://github.com)** *(Organized by Excel, Power BI, SQL, Python & Multi-Tool Capstones)*
+📂 **Central Portfolio Repository:** **[DATA-ANALYTICS-PORTFOLIO](https://github.com/Naaz-Parween786/DATA-ANALYTICS-PORTFOLIO)** *(Organized by Excel, Power BI, SQL, Python & Multi-Tool Capstones)*
 
 ### 1. [Financial Audit Data Pipeline & Power BI Dashboard](https://github.com) *(Internship Capstone)*
 * **Business Impact:** Built an end-to-end ETL and reconciliation pipeline across **100,000 raw server logs** and **14,183 active SQLite user profiles**, reconciling **$148.27M USD** in active-user revenue across 53,899 validated transactions into an interactive Power BI dashboard.
