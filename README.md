@@ -49,7 +49,7 @@ I am a Computer Applications graduate pursuing a career in **Data Analytics and 
 ---
 
 ## 🎓 Education & Core Certifications
-* **B.Sc. (Honours) in Computer Applications** — *Marwari College, Ranchi University* *(2023 – 2026)*
+* **B.Sc. (Honours) in Computer Applications** — *Marwari College, Ranchi University* *(9.09 CGPA, 2026)*
 * **Intermediate (12th, Science – PCM)** — *Ursuline Intermediate College, Ranchi* *(79.6%, 2023)*
 * **Secondary (10th)** — *Mother's International School, Ranchi* *(83.0%, 2021)*
 * **Advance Diploma in Computer Applications (ADCA)** — *Banerjee Tutorial & Computer Academy, Ranchi* *(Grade A+, 2024)*
