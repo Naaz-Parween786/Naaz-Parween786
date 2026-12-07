@@ -1,13 +1,14 @@
 # Hi, I'm Naaz Parween 👋
 
 🎓 **B.Sc. (Hons.) in Computer Applications** | Marwari College, Ranchi University (2023 – 2026)  
-📊 **Data Analyst & BI Developer** | Turning raw operational and financial data into actionable decisions  
+📊 **Aspiring Data Analyst** | Turning raw operational and financial data into actionable decisions  
 📍 Ranchi, Jharkhand, India *(Open to Remote & On-Site Data Analyst Roles)*
 
 ---
 
 ## 💼 About Me
-I am a Computer Applications graduate specializing in **Data Analytics, Business Intelligence, and Automated ETL Pipelines**. Backed by a **3-month Data Analytics Internship** and end-to-end analytical case studies, I focus on cleaning messy real-world datasets, modeling business KPIs, and building interactive dashboards using **Excel, SQL, Power BI, and Python**.
+I am a Computer Applications graduate pursuing a career in **Data Analytics and Business Intelligence**. Through my **3-month Data Analytics Internship** and hands-on projects, I have gained practical experience cleaning messy datasets, modeling business KPIs, and building interactive dashboards with **Excel, SQL, Power BI, and Python**.
+
 
 ---
 
