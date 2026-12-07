@@ -23,15 +23,15 @@ I am a Computer Applications graduate pursuing a career in **Data Analytics and 
 ## 🏆 Featured Data Analytics Case Studies
 📂 **Central Portfolio Repository:** **[DATA-ANALYTICS-PORTFOLIO](https://github.com/Naaz-Parween786/DATA-ANALYTICS-PORTFOLIO)** *(Organized by Excel, Power BI, SQL, Python & Multi-Tool Capstones)*
 
-### 1. [Financial Audit Data Pipeline & Power BI Dashboard](https://github.com) *(Internship Capstone)*
+### 1. [Financial Audit Data Pipeline & Power BI Dashboard](https://github.com/Naaz-Parween786/DATA-ANALYTICS-PORTFOLIO/tree/main/05-Multi-Tool-Capstones/Financial-Audit-Data-Pipeline) *(Internship Capstone)*
 * **Business Impact:** Built an end-to-end ETL and reconciliation pipeline across **100,000 raw server logs** and **14,183 active SQLite user profiles**, reconciling **$148.27M USD** in active-user revenue across 53,899 validated transactions into an interactive Power BI dashboard.
 * **Tech Stack:** SQL (CTEs & `ROW_NUMBER()` Window Functions) · Python (Pandas, Regex, `.ffill()`) · Power BI (DAX)
 
-### 2. [Retail Profitability & Discount Optimization Dashboard](https://github.com)
+### 2. [Retail Profitability & Discount Optimization Dashboard](https://github.com/Naaz-Parween786/DATA-ANALYTICS-PORTFOLIO/tree/main/01-Excel-Analytics/02-Superstore-Profit-Optimization)
 * **Business Impact:** Audited 9,994 retail orders to uncover a **20% discount breaking point** where unit profit flipped negative (`-$46` to `-$107`/order), modeling a What-If discount cap recovering **+$219,191 (+76.5%)** in net profit.
 * **Tech Stack:** Excel · Power Query (ETL) · XLOOKUP · INDEX-MATCH · Weighted Calculated Fields · VBA Macros
 
-### 3. [Telecom Customer Churn & Revenue Retention Analysis](https://github.com)
+### 3. [Telecom Customer Churn & Revenue Retention Analysis](https://github.com/Naaz-Parween786/DATA-ANALYTICS-PORTFOLIO/tree/main/01-Excel-Analytics/01-Telecom-Customer-Churn-Analysis)
 * **Business Impact:** Analyzed 7,043 customer accounts (**26.5% churn rate / $139,131 MRR at risk**), isolating Month-to-Month contracts (`42.7%` churn) and high-tier Fiber Optic plans (`62.5%` churn) to propose targeted retention campaigns.
 * **Tech Stack:** Excel · Cohort Segmentation · PivotTables · Dynamic Slicers
 
